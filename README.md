@@ -93,12 +93,30 @@ Built specifically for high-volume quick-service environments, NEXUS POS handles
 
 ## 🎥 Demo & Screenshots
 
-> **Note:** Screenshots and demo videos will be added to the `./assets/` folder shortly.
+> All screenshots and video below are captured from **live counter operations** at Sri Sagara Bhavan, Bengaluru — real customers, real transactions, real time.
 
-### Visual Previews (Coming Soon):
-- **Dashboard Overview:** `./assets/dashboard.png` — Full POS interface with live cart, category tabs, and payment panel  
-- **Thermal Receipt Sample:** `./assets/receipt-sample.png` — Actual 80mm printout with token number, itemized billing, and channel indicator  
-- **Print Demo Video:** `./assets/demo-print.gif` — 30-second clip showing silent auto-print workflow from checkout to receipt ejection
+### POS Dashboard
+![POS Dashboard](./assets/dashboard.jpg)
+
+### Billing View — Live Cart with Item Selection
+![Billing View](./assets/billing-view.jpg)
+
+### Menu Categories Panel
+![Menu Categories](./assets/menu-categories.jpg)
+
+### Cart & Checkout Screen
+![Cart Checkout](./assets/cart-checkout.jpg)
+
+### 80mm Thermal Receipt Output
+![Receipt Sample](./assets/receipt-sample.jpg)
+
+### Live Counter in Action — Real Customers
+![Live Counter](./assets/live-counter.jpg)
+
+### 🎬 Live Demo Video — Real-Time POS Workflow
+> Full end-to-end demonstration: item selection → 3-tier pricing switch → checkout → silent 80mm thermal print
+
+[▶ Watch Demo: `demo-live.mp4`](./assets/demo-live.mp4)
 
 ---
 
