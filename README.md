@@ -101,16 +101,16 @@ Built specifically for high-volume quick-service environments, NEXUS POS handles
 ### Billing View — Live Cart with Item Selection
 ![Billing View](./assets/billing-view.jpg)
 
-### Menu Categories Panel
+### Last 10 Receipt Page
 ![Menu Categories](./assets/menu-categories.jpg)
 
-### Cart & Checkout Screen
+### Total Sales History 
 ![Cart Checkout](./assets/cart-checkout.jpg)
 
-### 80mm Thermal Receipt Output
+### Editing Menu for Manager option
 ![Receipt Sample](./assets/receipt-sample.jpg)
 
-### Live Counter in Action — Real Customers
+### Extra Services Menu for Manager
 ![Live Counter](./assets/live-counter.jpg)
 
 ### 🎬 Live Demo Video — Real-Time POS Workflow
